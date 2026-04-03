@@ -2,6 +2,7 @@
 
 CareLink is a premium, high-fidelity healthcare support platform designed to bridge the gap between patients in need and verified medical professionals/NGO volunteers.
 
+🔗 **Live Demo**: https://carelink-pink-three.vercel.app/
 ## 🚀 Tech Stack
 
 - **Framework**: [Next.js 16](https://nextjs.org/) (App Router & Turbopack)
